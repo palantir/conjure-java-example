@@ -28,17 +28,17 @@ com.google.errorprone:error_prone_annotations:2.52.0 (25 constraints: 0fb9fc77)
 
 com.google.guava:failureaccess:1.0.3 (1 constraints: 160ae3b4)
 
-com.google.guava:guava:33.8.0-jre (25 constraints: 5eedcd94)
+com.google.guava:guava:33.8.0-jre (25 constraints: 5ded0894)
 
 com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava (1 constraints: bd17c918)
 
 com.google.j2objc:j2objc-annotations:3.1 (1 constraints: b809f1a0)
 
-com.palantir.conjure.java:conjure-java-undertow-runtime:8.100.0 (1 constraints: 6b05c040)
+com.palantir.conjure.java:conjure-java-undertow-runtime:8.101.0 (1 constraints: 6c05c340)
 
-com.palantir.conjure.java:conjure-lib:8.100.0 (6 constraints: ee6d2fb7)
+com.palantir.conjure.java:conjure-lib:8.101.0 (6 constraints: f06dcab8)
 
-com.palantir.conjure.java:conjure-undertow-lib:8.100.0 (2 constraints: cf1c2be4)
+com.palantir.conjure.java:conjure-undertow-lib:8.101.0 (2 constraints: d01c2ee4)
 
 com.palantir.conjure.java.api:errors:2.83.0 (9 constraints: ceae9939)
 
@@ -46,31 +46,31 @@ com.palantir.conjure.java.api:ssl-config:2.83.0 (3 constraints: ca396c09)
 
 com.palantir.conjure.java.runtime:conjure-java-jackson-optimizations:8.51.0 (1 constraints: 841cc7a4)
 
-com.palantir.conjure.java.runtime:conjure-java-jackson-serialization:8.51.0 (3 constraints: 0940a768)
+com.palantir.conjure.java.runtime:conjure-java-jackson-serialization:8.51.0 (3 constraints: 02406e65)
 
 com.palantir.conjure.java.runtime:keystores:8.51.0 (2 constraints: 5f197add)
 
-com.palantir.deadlines:deadlines:0.31.0 (2 constraints: c92617da)
+com.palantir.deadlines:deadlines:0.31.0 (2 constraints: c226c8d8)
 
-com.palantir.ri:resource-identifier:2.26.0 (5 constraints: 685b8bea)
+com.palantir.ri:resource-identifier:2.27.0 (5 constraints: 6b5b4aec)
 
-com.palantir.safe-logging:logger:3.22.0 (20 constraints: a26f710b)
+com.palantir.safe-logging:logger:3.22.0 (20 constraints: a46fd00f)
 
 com.palantir.safe-logging:logger-slf4j:3.22.0 (1 constraints: 320e9150)
 
 com.palantir.safe-logging:logger-spi:3.22.0 (2 constraints: 731e78b0)
 
-com.palantir.safe-logging:preconditions:3.22.0 (26 constraints: 82cbd07e)
+com.palantir.safe-logging:preconditions:3.22.0 (26 constraints: 86cb9b8d)
 
-com.palantir.safe-logging:safe-logging:3.22.0 (24 constraints: 1eb53eeb)
+com.palantir.safe-logging:safe-logging:3.22.0 (24 constraints: 21b58ef8)
 
-com.palantir.tokens:auth-tokens:4.14.0 (6 constraints: 216e1769)
+com.palantir.tokens:auth-tokens:4.14.0 (6 constraints: 246e786b)
 
-com.palantir.tracing:tracing:6.43.0 (7 constraints: 007eb295)
+com.palantir.tracing:tracing:6.43.0 (7 constraints: 027ee096)
 
-com.palantir.tracing:tracing-api:6.43.0 (5 constraints: 1f5839d7)
+com.palantir.tracing:tracing-api:6.43.0 (5 constraints: 2158fbd7)
 
-com.palantir.tracing:tracing-undertow:6.42.0 (1 constraints: 65177737)
+com.palantir.tracing:tracing-undertow:6.43.0 (1 constraints: 66177a37)
 
 com.palantir.tritium:tritium-api:0.144.0 (2 constraints: 931f52f4)
 
@@ -132,7 +132,7 @@ org.jspecify:jspecify:1.0.1 (20 constraints: aa42e3aa)
 
 org.mpierce.metrics.reservoir:hdrhistogram-metrics-reservoir:1.1.3 (1 constraints: 0d10f991)
 
-org.slf4j:slf4j-api:2.0.19 (7 constraints: 0d766b39)
+org.slf4j:slf4j-api:2.0.19 (7 constraints: 0f768f3b)
 
 org.wildfly.client:wildfly-client-config:1.0.1.Final (1 constraints: 940c6308)
 
