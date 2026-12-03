@@ -36,35 +36,35 @@ com.google.j2objc:j2objc-annotations:3.1 (1 constraints: b809f1a0)
 
 com.palantir.conjure.java:conjure-java-undertow-runtime:8.103.0 (1 constraints: 6e05c940)
 
-com.palantir.conjure.java:conjure-lib:8.103.0 (6 constraints: f46d00bc)
+com.palantir.conjure.java:conjure-lib:8.103.0 (6 constraints: f76d26bd)
 
 com.palantir.conjure.java:conjure-undertow-lib:8.103.0 (2 constraints: d21c34e4)
 
-com.palantir.conjure.java.api:errors:2.84.0 (9 constraints: cfaeeb3a)
+com.palantir.conjure.java.api:errors:2.84.0 (9 constraints: d2ae653d)
 
-com.palantir.conjure.java.api:ssl-config:2.83.0 (3 constraints: ca396c09)
+com.palantir.conjure.java.api:ssl-config:2.84.0 (3 constraints: cd39180a)
 
-com.palantir.conjure.java.runtime:conjure-java-jackson-optimizations:8.51.0 (1 constraints: 841cc7a4)
+com.palantir.conjure.java.runtime:conjure-java-jackson-optimizations:8.52.0 (1 constraints: 851ccaa4)
 
-com.palantir.conjure.java.runtime:conjure-java-jackson-serialization:8.51.0 (3 constraints: 02406e65)
+com.palantir.conjure.java.runtime:conjure-java-jackson-serialization:8.52.0 (3 constraints: 0440a265)
 
-com.palantir.conjure.java.runtime:keystores:8.51.0 (2 constraints: 5f197add)
+com.palantir.conjure.java.runtime:keystores:8.52.0 (2 constraints: 6119b9dd)
 
 com.palantir.deadlines:deadlines:0.32.0 (2 constraints: c326f8d8)
 
-com.palantir.ri:resource-identifier:2.27.0 (5 constraints: 6b5b4aec)
+com.palantir.ri:resource-identifier:2.27.0 (5 constraints: 6d5b7fec)
 
-com.palantir.safe-logging:logger:3.22.0 (20 constraints: a76f5f12)
+com.palantir.safe-logging:logger:3.22.0 (20 constraints: a86f0216)
 
 com.palantir.safe-logging:logger-slf4j:3.22.0 (1 constraints: 320e9150)
 
 com.palantir.safe-logging:logger-spi:3.22.0 (2 constraints: 731e78b0)
 
-com.palantir.safe-logging:preconditions:3.22.0 (26 constraints: 8acb6295)
+com.palantir.safe-logging:preconditions:3.22.0 (26 constraints: 8ccb629d)
 
-com.palantir.safe-logging:safe-logging:3.22.0 (24 constraints: 25b592ff)
+com.palantir.safe-logging:safe-logging:3.22.0 (24 constraints: 26b57803)
 
-com.palantir.tokens:auth-tokens:4.14.0 (6 constraints: 246e786b)
+com.palantir.tokens:auth-tokens:4.14.0 (6 constraints: 256ed86b)
 
 com.palantir.tracing:tracing:6.43.0 (7 constraints: 027ee096)
 
@@ -78,9 +78,9 @@ com.palantir.tritium:tritium-core:0.145.0 (1 constraints: 7210b6b2)
 
 com.palantir.tritium:tritium-ids:0.128.0 (1 constraints: fe0f9aa6)
 
-com.palantir.tritium:tritium-metrics:0.145.0 (4 constraints: fd46fa7a)
+com.palantir.tritium:tritium-metrics:0.145.0 (4 constraints: 00479a7b)
 
-com.palantir.tritium:tritium-registry:0.145.0 (8 constraints: 57a1c13c)
+com.palantir.tritium:tritium-registry:0.145.0 (8 constraints: 5aa1ee3d)
 
 io.dropwizard.metrics:metrics-core:4.2.40 (8 constraints: 7da10ccd)
 
@@ -148,31 +148,31 @@ com.netflix.feign:feign-core:8.18.0 (2 constraints: 96266a97)
 
 com.netflix.feign:feign-jackson:8.18.0 (1 constraints: c718909e)
 
-com.palantir.conjure.java.api:service-config:2.83.0 (4 constraints: 4f50291e)
+com.palantir.conjure.java.api:service-config:2.84.0 (4 constraints: 5150421f)
 
 com.palantir.conjure.java.api:test-utils:2.84.0 (1 constraints: 4005573b)
 
-com.palantir.conjure.java.runtime:client-config:8.51.0 (4 constraints: b555cc19)
+com.palantir.conjure.java.runtime:client-config:8.52.0 (4 constraints: b9551a1b)
 
-com.palantir.conjure.java.runtime:conjure-java-annotations:8.51.0 (1 constraints: c4188b9e)
+com.palantir.conjure.java.runtime:conjure-java-annotations:8.52.0 (1 constraints: c5188e9e)
 
-com.palantir.conjure.java.runtime:conjure-java-jaxrs-client:8.51.0 (1 constraints: 4005663b)
+com.palantir.conjure.java.runtime:conjure-java-jaxrs-client:8.52.0 (1 constraints: 4105693b)
 
-com.palantir.conjure.java.runtime:conjure-java-legacy-clients:8.51.0 (1 constraints: c4188b9e)
+com.palantir.conjure.java.runtime:conjure-java-legacy-clients:8.52.0 (1 constraints: c5188e9e)
 
-com.palantir.conjure.java.runtime:refresh-utils:8.51.0 (1 constraints: c4188b9e)
+com.palantir.conjure.java.runtime:refresh-utils:8.52.0 (1 constraints: c5188e9e)
 
-com.palantir.dialogue:dialogue-apache-hc5-client:6.58.0 (1 constraints: c918949e)
+com.palantir.dialogue:dialogue-apache-hc5-client:6.59.0 (1 constraints: ca18979e)
 
-com.palantir.dialogue:dialogue-blocking-channels:6.58.0 (2 constraints: e523abb4)
+com.palantir.dialogue:dialogue-blocking-channels:6.59.0 (2 constraints: e723dfb4)
 
-com.palantir.dialogue:dialogue-core:6.58.0 (2 constraints: cf2cfabe)
+com.palantir.dialogue:dialogue-core:6.59.0 (2 constraints: d12c3abf)
 
-com.palantir.dialogue:dialogue-futures:6.58.0 (3 constraints: e03381c1)
+com.palantir.dialogue:dialogue-futures:6.59.0 (3 constraints: e33313c2)
 
-com.palantir.dialogue:dialogue-serde:6.58.0 (1 constraints: c918949e)
+com.palantir.dialogue:dialogue-serde:6.59.0 (1 constraints: ca18979e)
 
-com.palantir.dialogue:dialogue-target:6.58.0 (5 constraints: ae60f695)
+com.palantir.dialogue:dialogue-target:6.59.0 (5 constraints: b360f297)
 
 com.palantir.refreshable:refreshable:2.20.0 (2 constraints: 7b23d184)
 
