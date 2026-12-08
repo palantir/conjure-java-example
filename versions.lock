@@ -48,7 +48,7 @@ com.palantir.conjure.java.runtime:conjure-java-jackson-optimizations:8.53.0 (1 c
 
 com.palantir.conjure.java.runtime:conjure-java-jackson-serialization:8.53.0 (3 constraints: 0740bf66)
 
-com.palantir.conjure.java.runtime:keystores:8.53.0 (2 constraints: 6219bcdd)
+com.palantir.conjure.java.runtime:keystores:8.53.0 (2 constraints: 6319f8dd)
 
 com.palantir.deadlines:deadlines:0.32.0 (2 constraints: c326f8d8)
 
@@ -156,7 +156,7 @@ com.palantir.conjure.java.runtime:client-config:8.53.0 (4 constraints: bb55351c)
 
 com.palantir.conjure.java.runtime:conjure-java-annotations:8.53.0 (1 constraints: c618919e)
 
-com.palantir.conjure.java.runtime:conjure-java-jaxrs-client:8.53.0 (1 constraints: 4105693b)
+com.palantir.conjure.java.runtime:conjure-java-jaxrs-client:8.53.0 (1 constraints: 42056c3b)
 
 com.palantir.conjure.java.runtime:conjure-java-legacy-clients:8.53.0 (1 constraints: c618919e)
 
