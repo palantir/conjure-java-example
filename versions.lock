@@ -34,11 +34,11 @@ com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava (1 c
 
 com.google.j2objc:j2objc-annotations:3.1 (1 constraints: b809f1a0)
 
-com.palantir.conjure.java:conjure-java-undertow-runtime:8.105.0 (1 constraints: 7005cf40)
+com.palantir.conjure.java:conjure-java-undertow-runtime:8.106.0 (1 constraints: 7105d240)
 
-com.palantir.conjure.java:conjure-lib:8.105.0 (6 constraints: fb6d5cc0)
+com.palantir.conjure.java:conjure-lib:8.106.0 (6 constraints: fd6df7c1)
 
-com.palantir.conjure.java:conjure-undertow-lib:8.105.0 (2 constraints: d41c3ae4)
+com.palantir.conjure.java:conjure-undertow-lib:8.106.0 (2 constraints: d51c3de4)
 
 com.palantir.conjure.java.api:errors:2.84.0 (9 constraints: d4ae9c40)
 
@@ -54,23 +54,23 @@ com.palantir.deadlines:deadlines:0.32.0 (2 constraints: c326f8d8)
 
 com.palantir.ri:resource-identifier:2.27.0 (5 constraints: 6d5b7fec)
 
-com.palantir.safe-logging:logger:3.22.0 (20 constraints: a96fdd16)
+com.palantir.safe-logging:logger:3.22.0 (20 constraints: ab6f1818)
 
 com.palantir.safe-logging:logger-slf4j:3.22.0 (1 constraints: 320e9150)
 
 com.palantir.safe-logging:logger-spi:3.22.0 (2 constraints: 731e78b0)
 
-com.palantir.safe-logging:preconditions:3.22.0 (26 constraints: 8dcb6c9e)
+com.palantir.safe-logging:preconditions:3.22.0 (26 constraints: 8fcb05a0)
 
-com.palantir.safe-logging:safe-logging:3.22.0 (24 constraints: 26b57803)
+com.palantir.safe-logging:safe-logging:3.22.0 (24 constraints: 27b50304)
 
 com.palantir.tokens:auth-tokens:4.15.0 (6 constraints: 286e396e)
 
-com.palantir.tracing:tracing:6.43.0 (7 constraints: 027ee096)
+com.palantir.tracing:tracing:6.44.0 (7 constraints: 047e0e98)
 
-com.palantir.tracing:tracing-api:6.43.0 (5 constraints: 2158fbd7)
+com.palantir.tracing:tracing-api:6.44.0 (5 constraints: 2458efd8)
 
-com.palantir.tracing:tracing-undertow:6.43.0 (1 constraints: 66177a37)
+com.palantir.tracing:tracing-undertow:6.44.0 (1 constraints: 67177d37)
 
 com.palantir.tritium:tritium-api:0.145.0 (2 constraints: 951f87f4)
 
