@@ -40,7 +40,7 @@ com.palantir.conjure.java:conjure-lib:8.106.0 (6 constraints: fd6df7c1)
 
 com.palantir.conjure.java:conjure-undertow-lib:8.106.0 (2 constraints: d51c3de4)
 
-com.palantir.conjure.java.api:errors:2.84.0 (9 constraints: d4ae9c40)
+com.palantir.conjure.java.api:errors:2.85.0 (9 constraints: d5aeee41)
 
 com.palantir.conjure.java.api:ssl-config:2.84.0 (3 constraints: cd39180a)
 
@@ -150,7 +150,7 @@ com.netflix.feign:feign-jackson:8.18.0 (1 constraints: c718909e)
 
 com.palantir.conjure.java.api:service-config:2.84.0 (4 constraints: 5150421f)
 
-com.palantir.conjure.java.api:test-utils:2.84.0 (1 constraints: 4005573b)
+com.palantir.conjure.java.api:test-utils:2.85.0 (1 constraints: 41055a3b)
 
 com.palantir.conjure.java.runtime:client-config:8.53.0 (4 constraints: bb55351c)
 
