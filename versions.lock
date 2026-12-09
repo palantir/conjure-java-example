@@ -34,11 +34,11 @@ com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava (1 c
 
 com.google.j2objc:j2objc-annotations:3.1 (1 constraints: b809f1a0)
 
-com.palantir.conjure.java:conjure-java-undertow-runtime:8.106.0 (1 constraints: 7105d240)
+com.palantir.conjure.java:conjure-java-undertow-runtime:8.107.0 (1 constraints: 7205d540)
 
-com.palantir.conjure.java:conjure-lib:8.106.0 (6 constraints: fd6df7c1)
+com.palantir.conjure.java:conjure-lib:8.107.0 (6 constraints: ff6d92c3)
 
-com.palantir.conjure.java:conjure-undertow-lib:8.106.0 (2 constraints: d51c3de4)
+com.palantir.conjure.java:conjure-undertow-lib:8.107.0 (2 constraints: d61c40e4)
 
 com.palantir.conjure.java.api:errors:2.85.0 (9 constraints: d5aeee41)
 
